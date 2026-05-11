@@ -2,6 +2,14 @@
 
 A C# Console Application that uses Entity Framework Core Code-First to model core banking operations with clean architecture-style separation. The project focuses on backend fundamentals: domain modeling, Fluent API configuration, validation boundaries, service-layer business rules, deterministic seeding, and financial consistency.
 
+## Project Context
+
+This project is primarily a learning and practice project, not a production-grade banking system or a real business application.
+
+The goal is to apply and demonstrate the concepts I learned in Entity Framework Core, layered architecture, validation, seeding, and service-layer design. Some architectural decisions may look more structured than what a small console app strictly needs, but they are intentional for learning, practice, and showcasing backend fundamentals.
+
+The project is not meant to over-engineer a simple console application. It is meant to show that the code is organized, maintainable, and built with clear separation of responsibilities.
+
 This is not a Web API and not a UI-heavy project. It is an EF Core practice project designed to demonstrate maintainable data modeling and application workflow design in a console environment.
 
 ## Project Goals
