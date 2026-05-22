@@ -10,8 +10,6 @@ The goal is to apply and demonstrate the concepts I learned in Entity Framework 
 
 The project is not meant to over-engineer a simple console application. It is meant to show that the code is organized, maintainable, and built with clear separation of responsibilities.
 
-This is not a Web API and not a UI-heavy project. It is an EF Core practice project designed to demonstrate maintainable data modeling and application workflow design in a console environment.
-
 ## Project Goals
 
 This project demonstrates:
@@ -39,6 +37,7 @@ This project demonstrates:
 - Console Application
 
 ## Architecture Overview
+**Single-project Monolith**
 
 The project follows a simple layered structure suitable for a Console App:
 
